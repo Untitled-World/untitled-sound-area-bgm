@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-sound-area-bgm",
+  "kind": "sound_area_bgm",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-sound-area-bgm/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-sound-area-bgm/",
+  "status": "planned"
+}
